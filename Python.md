@@ -24,5 +24,9 @@
 * `len(list1)` -> #4
 * 
 
+### Tuples
+* `tuple1 = () `-> #Boş tuple
+* `tuple1 = ("abc", 24, True, 10)`  -> `('abc', 24, True, 10)`
+
 
 
