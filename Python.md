@@ -27,6 +27,9 @@
 ### Tuples
 * `tuple1 = () `-> #Boş tuple
 * `tuple1 = ("abc", 24, True, 10)`  -> `('abc', 24, True, 10)`
+* `tuple1 = ('abc',)`  ->type tuple  `tuple1 =('abc')` -> type string
+* `tuple1 = (0, 1, 2, 3)`  `tuple1[0] = 4`  #Error tuples are immutable
+* **Tuples are unchangeable, meaning that you cannot change, add, or remove items once the tuple is created.**
 
 
 
