@@ -13,12 +13,16 @@
 4. Sets
 
 ### Lists
+* Listeler referans tiplidir.
 * `a = list() or b = [ ] `
 * `ss =["sum", "ey", "ra"]` `len(ss)` #3 
-* `ss + ["android"] ` or `ss.append("android") `-> ["sum","ey","ra","android"]  
-* `ss.pop(0)` -> `['ey','ra']`
+* `ss + ["android"] ` or `ss.append("android") ` or  `ss.insert(3,"android")`-> ['sum','ey','ra','android']  
+* `ss.pop(0)` or `ss.remove("sum")` -> `['ey','ra']`
 * `ss.clear()` -> []
 * `list1 = ["abc", 24, True, 10]` -> `['abc', 24, True, 10]`
+* `list1[1] = "black"` -> `["abc", "black", True, 10]`
+* `len(list1)` -> #4
+* 
 
 
 
